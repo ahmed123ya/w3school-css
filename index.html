@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    *{
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+    }
+    header{
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        position: fixed;
+        width: 100%;
+        height: 10vh;
+        top:0;
+        background-color: white;
+        z-index: 1000;
+    }
+    header > img{
+        width: 50px;
+        height: 50px;
+        
+    }
+    #icons{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    #icons  a{
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+    }
+    #icons  a:hover{
+        text-decoration: underline;
+        border: none;
+        color: #0aff68;
+        cursor: pointer;
+        border-radius: 20px
+    }
+    #icons >div:hover{
+        padding: 10px;
+        border: none;
+       border-radius: 20px;
+       background-color: lightgray;
+    }
+    #icons > button{
+        background-color: #0aff68;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 10px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+     #icons > button:hover{
+        background-color: #068033;
+     }
+     header > select{
+        padding: 10px;
+        border: none;
+        border-radius: 10px;
+        font-weight: bold;
+        cursor: pointer;
+     }
+        header > select:hover{
+            background-color: darkgreen;
+        }
+        header > input{
+            padding: 10px;
+            border: 1px solid gray;
+            border-radius: 20px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        header > input:focus{
+            border: 3px solid rgb(4, 116, 4);
+            outline: none;
+         }
+#top{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 8vh;
+    background-color: black;
+    position: fixed;
+    top: 10vh;
+    justify-content: space-around;
+    color: white;
+    column-gap: 20px;
+    overflow-x: scroll;
+    white-space: nowrap;
+    z-index: 999;
+}
+
+#top a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 10px 15px;
+    display: inline-block;
+}
+#top a :hover{
+    color: gray;
+}
+#css {
+    background-color: #0c7935; 
+    color: black;               
+    border-radius: 8px;        
+}
+#sidebar{
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 18vh;
+    width: 20%;
+    height: 82vh;
+    
+    background-color: #E7E9EB;
+    overflow: auto;
+
+}
+#sidebar > h1{
+    text-align: center;
+    font-weight: bold;
+}
+#sidebar >a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    padding-left: 20px;
+    display: inline-block;
+}
+body {
+  padding-top: 18vh; /* sirf content ke liye upar space */
+}
+
+#main {
+  width: 80%;
+  margin-left: 20%;
+  position: relative;
+}
+#main > img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+  </style>
+</head>
+<body>
+    <header>
+        <img src="images/W3Schools-Icon-2020.png" alt="logo" info ="HOME">
+        <select name="tutorials" id="">
+            <option value="tutorials">tutorials</option>
+        </select>
+        <select name="references" id="">
+            <option value="references">references</option>
+        </select>
+        <select name="exercises" id="">
+            <option value="exercises">exercises</option>
+        </select>
+        <select name="certificates" id="">
+            <option value="certificates">certificates</option>
+        </select>
+        <input type="search" name="" id="" placeholder="Search... " >
+      <div id="icons">
+        <div id="icon1">
+              <i class="fa-solid fa-graduation-cap" style="color: #B197FC;"></i>
+        <a href="#">For Teachers</a>
+        </div>
+      <div id="icon2">
+        <i class="fa-solid fa-wand-magic-sparkles" style="color: #B197FC;"></i>
+        <a href="#">Upgrade to Pro</a>
+      </div>
+        <div id="icon3">
+            <i class="fa-solid fa-cart-shopping" style="color: #B197FC;"></i>
+        <a href="#">Get Certified</a>
+        </div>
+        <button>sign in</button>
+
+      </div>
+        </header>
+        <div id="top">
+            <a href="#">Html</a>
+            <a href="#" id="css">CSS</a>
+            <a href="#">JavaScript</a>
+            <a href="#">Python</a>
+            <a href="#">SQL</a>
+            <a href="#">Bootstrap</a>
+            <a href="#">PHP</a>
+            <a href="#">Java</a>
+            <a href="#">C++</a>
+            <a href="#">C#</a>
+            <a href="#">R</a>
+            <a href="#">Go</a>
+            <a href="#">Kotlin</a>
+            <a href="#">Swift</a>
+            <a href="#">Ruby</a>
+            <a href="#">Node.js</a>
+            <a href="#">Django</a>
+            <a href="#">React</a>
+            <a href="#">Angular</a>
+            <a href="#">Vue.js</a>
+            <a href="#">Sass</a>
+            <a href="#">Less</a>
+            <a href="#">Tailwind</a>
+            <a href="#">WordPress</a>
+            <a href="#">Git</a>
+            <a href="#">Web Development</a>
+            <a href="#">Data Science</a>
+            <a href="#">Machine Learning</a>
+            <a href="#">AI</a>
+            <a href="#">Cloud</a>
+            <a href="#">More</a>
+        </div>
+        <div id="sidebar">
+            <h1>Css Tutorial</h1>
+            <a href="#" id="home">Css Home</a>
+            <a href="#">Css Intro</a>
+            <a href="#">Css Syntax</a>
+            <a href="#">Css Selectors</a>
+            <a href="#">Css How To</a>
+            <a href="#">Css Colors</a>
+            <a href="#">Css Backgrounds</a>
+            <a href="#">Css Borders</a>
+            <a href="#">Css Margins</a>
+            <a href="#">Css Padding</a>
+            <a href="#">Css Height/Width</a>
+            <a href="#">Css Box Model</a>
+            <a href="#">Css Outline</a>
+            <a href="#">Css Text</a>
+            <a href="#">Css Fonts</a>
+            <a href="#">Css Icons</a>
+            <a href="#">Css Links</a>
+            <a href="#">Css Lists</a>
+            <a href="#">Css Tables</a>
+            <a href="#">Css Display</a>
+            <a href="#">Css Max-width</a>
+            <a href="#">Css Position</a>
+            <a href="#">Css Overflow</a>
+            <a href="#">Css Float</a>
+            <a href="#">Css Inline-block</a>
+            <a href="#">Css Align</a>
+            <a href="#">Css Combinators</a>
+            <a href="#">Css Pseudo-class</a>
+            <a href="#">Css Pseudo-element</a>
+            <a href="#">Css Opacity</a>
+            <a href="#">Css Navigation Bar</a>
+            <a href="#">Css Dropdowns</a>
+            <a href="#">Css Image Gallery</a>
+            <a href="#">Css Image Sprites</a>
+            <a href="#">Css Attr Selectors</a>
+            <a href="#">Css Forms</a>
+            </div>
+            <div id="main">
+                <img src="images/yousef-espanioly-hL4JNNkWiwI-unsplash.jpg" alt="image">
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Explicabo, reiciendis impedit, vero id alias laborum unde assumenda cupiditate sint odio eos ea aliquid ratione, sunt ipsam fuga debitis earum natus excepturi eius veritatis eum dicta placeat non? Dolor quae reprehenderit dolores provident. Perspiciatis ipsam omnis, cum mollitia et reiciendis repudiandae iusto quidem necessitatibus, cumque labore dicta sapiente alias! Saepe voluptatum quas vitae repudiandae quo animi totam incidunt nemo quaerat mollitia omnis velit temporibus officiis numquam debitis libero, magnam commodi? Quos quo repellendus ducimus consequuntur veniam, at possimus aliquid! Voluptas ullam corporis accusantium illum sequi, pariatur repudiandae enim velit quas fugiat? Autem nesciunt quisquam, eligendi vel officia aperiam iure veniam sed molestiae, incidunt blanditiis corrupti in ad, consequuntur commodi! Possimus facilis quia rerum libero architecto necessitatibus provident perspiciatis, consequuntur fuga ad magni nostrum itaque maxime suscipit nulla praesentium natus vitae quaerat repudiandae quae. Qui veniam quo impedit minima sint dolorum dolore laudantium corrupti. Harum, excepturi quis nostrum illum amet laboriosam quam beatae, maxime voluptate doloribus fugit distinctio? Velit vel, cupiditate eaque eius blanditiis sit. Perspiciatis, ut. Architecto eligendi libero nostrum aliquam voluptas omnis excepturi fuga beatae, quod harum minus facilis eveniet saepe, ducimus aperiam magnam amet dolore asperiores eaque quo quidem iure. Dignissimos sapiente, alias neque explicabo eos veniam repellendus dolores, distinctio, dolor sequi atque unde tempora sed delectus minus officia quod saepe architecto. Fugiat, eaque deleniti culpa quisquam maiores enim architecto quae dolorum cum? Reiciendis placeat iusto dolores quis sint fuga neque voluptates aperiam officia et. Laboriosam fugiat sunt soluta totam consectetur? Reprehenderit iure quos distinctio officiis quibusdam ipsa deserunt ullam architecto minus totam explicabo molestias earum quia illo debitis illum voluptatibus optio assumenda, hic sint? Molestias beatae sequi a vitae quisquam culpa suscipit. Consequatur distinctio vitae, dicta iste dolore, deserunt explicabo velit illum repudiandae quisquam impedit qui magni ipsa pariatur exercitationem? Sunt ipsum ipsam ad commodi voluptas nostrum. Quidem soluta expedita saepe non animi neque dolorem incidunt sed! Blanditiis repellendus quasi architecto, nam reiciendis rerum, pariatur culpa doloremque dolorum fugiat nisi ea minima recusandae quos temporibus deserunt voluptatibus rem dolore ipsam voluptatem laudantium eaque. Enim et hic quo maxime quia mollitia consectetur dolorum sunt expedita amet voluptas, suscipit distinctio quidem placeat magni aliquam libero recusandae, repellat nisi repudiandae tempora. Maxime, amet natus? Fuga accusamus at, iure provident harum inventore culpa eius doloremque nisi asperiores, minima sit in illum ab aperiam! Pariatur ab dignissimos in dolorum eveniet voluptates doloribus aliquid!</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores, nesciunt sed molestiae nisi molestias, tempora sequi minima velit iusto est officia a, exercitationem praesentium odit dignissimos natus doloremque libero facere nihil dolore magni obcaecati! Eligendi quidem obcaecati, provident quam, earum quae blanditiis fugiat natus corporis mollitia magni veritatis animi quis facilis et voluptates similique vel consequuntur numquam placeat dolorum. Pariatur, rem. Sunt, reprehenderit ipsam ratione adipisci repellendus nulla iusto omnis magni culpa explicabo sed. Deserunt ducimus dolores dolore tempore quasi sint quisquam obcaecati commodi, quae eum assumenda veritatis voluptatibus voluptatem recusandae veniam alias? Quia aut reprehenderit placeat vel possimus impedit iure consectetur, est, ullam voluptatibus vero ut porro harum amet sequi qui tenetur mollitia, fugit nobis asperiores atque sint doloribus excepturi eaque! Nesciunt culpa omnis unde maiores blanditiis vitae laudantium non sit, sapiente autem velit ullam ab consectetur aliquam voluptate in reiciendis cum dicta facere sed molestias architecto consequuntur nobis debitis. Reiciendis nostrum ratione voluptatum amet sed quis consequuntur quo. Veritatis sunt esse fugiat culpa explicabo. Quam libero, sequi nulla quos quis dolorem. Explicabo accusantium architecto sequi quibusdam error, ex in nam eveniet unde optio ipsam placeat eligendi, consequuntur recusandae? Atque cum natus esse, vero aliquam iste quidem quibusdam at exercitationem quae perspiciatis, deserunt sapiente temporibus odio. At omnis delectus velit officia ad, esse commodi accusantium cumque harum, laudantium quidem, magnam tenetur assumenda perspiciatis? Adipisci doloribus dignissimos distinctio ipsam dolore numquam expedita at quasi blanditiis. Animi, explicabo. Animi minima illum omnis quis unde fuga placeat obcaecati eius iusto earum, quia cum adipisci? Optio tempora error iusto ducimus assumenda veritatis beatae sint magnam eveniet magni, dolor, delectus dolore. Aperiam ratione nesciunt rerum iusto laborum nostrum, tempora impedit nemo voluptatum est ut vel sit animi dolorum eveniet commodi voluptatem, autem saepe? Pariatur dolores amet nulla at dolor obcaecati, quasi tempore molestiae deleniti ipsam debitis sit officia enim in blanditiis cupiditate iusto. Aut incidunt dolores amet ipsum vitae voluptate sed beatae esse illum pariatur quaerat similique, voluptates adipisci exercitationem eum tenetur sequi porro impedit laborum officia. Quo, rem est nisi autem explicabo, unde consectetur velit asperiores, officiis in veniam amet! Laudantium asperiores quod consequatur animi provident saepe illum sunt. Aliquid enim facilis saepe nisi. Sunt doloribus nemo soluta quidem veniam optio voluptas saepe aut dolorem animi iusto libero tempore repellendus recusandae dolor velit commodi vero adipisci iure hic, dicta esse. Commodi a quibusdam dignissimos, modi quam doloribus fugit, voluptate nobis enim id itaque atque repellendus inventore quasi, deserunt ratione optio reiciendis! Necessitatibus, quod. Assumenda quidem repellendus explicabo, commodi iusto atque animi doloribus reiciendis laudantium sapiente cumque libero molestias dolore eligendi veniam, esse at saepe nam ea aliquid! Ducimus itaque tempora harum ex, a necessitatibus. Aspernatur beatae delectus ut iure numquam et mollitia obcaecati itaque vel quae necessitatibus ratione odit ea est libero vitae voluptatem eaque non molestiae, dolores exercitationem aperiam, at a nulla. Est, aut. Recusandae, facilis dolores! Voluptates modi molestiae earum corporis consequuntur nisi fugiat numquam veritatis, suscipit quis qui. Dolore labore harum, eveniet iste sint quasi tempore veniam consequatur vero voluptate exercitationem rem ipsam magni quae, enim excepturi perferendis asperiores unde voluptates alias. In dicta illo minus ex, enim omnis ratione. Distinctio eaque libero fuga magnam obcaecati esse commodi doloribus optio repellendus odio. Voluptates error odio quia ipsum alias, in reiciendis consequatur sit nobis nulla cupiditate! Assumenda omnis incidunt, quo voluptatem, temporibus repudiandae laudantium et minus architecto perspiciatis ex id dolor earum necessitatibus alias excepturi expedita animi quibusdam in cumque explicabo velit, placeat voluptas. Repudiandae facere sapiente veritatis consectetur, itaque id cum architecto? Molestias quos accusantium labore, architecto aut expedita eveniet rerum aperiam doloribus doloremque consequuntur distinctio? Ut ratione voluptas ab neque vel voluptatem ipsum repellat reprehenderit vitae, nesciunt veritatis molestias perferendis amet saepe perspiciatis corporis sequi labore eveniet totam? Itaque dolorem dolores expedita aut velit beatae, in fuga laboriosam odit a voluptatum deleniti qui quo eius eum. Totam perferendis eaque cum doloremque nihil laborum omnis, autem, at natus minus, atque ab sapiente cupiditate quaerat impedit itaque molestias id vitae fuga commodi ratione laudantium. Accusamus consectetur commodi numquam tempora dicta ad, rem blanditiis facere nisi sapiente harum quas magnam nobis non illo repellendus. Aperiam rem exercitationem eius facere, magnam ut sequi veniam, repellendus iusto enim tempora, eligendi inventore deserunt. Ea quidem doloribus eligendi nesciunt. Veniam eveniet odio voluptates beatae provident vero nemo, voluptate nobis? Non, ducimus quia! Ex perspiciatis, magni, laudantium maxime accusamus fuga iste saepe architecto omnis neque veniam impedit? Quibusdam neque odio nihil? Saepe quas nobis vel, consectetur laboriosam officia repudiandae aspernatur ex doloribus expedita, molestiae consequatur autem molestias hic ratione qui magnam asperiores dignissimos ipsam provident ab error dolorem. Corporis officiis sit recusandae eos quam adipisci corrupti ad at exercitationem dignissimos expedita consequatur iusto ducimus sed nobis beatae nesciunt iure delectus rerum veritatis, vitae modi ea? Voluptate a eius et tempore culpa sed libero? Eum dignissimos iusto eligendi quia voluptatibus incidunt quidem omnis voluptate. Totam rerum quia accusantium repudiandae dolor ab debitis fugiat tempore illum a, ducimus nobis libero commodi quae maiores excepturi distinctio ipsum fuga in magnam quos repellendus deleniti architecto? Provident, voluptate dolorem. Aspernatur cumque doloremque enim illum. Ipsam tenetur rem modi id ullam ex. Optio repudiandae repellendus est accusantium voluptates facere non fugit, error nobis, laborum consequatur, ipsa voluptate? Officia, a fugit? Minima iusto sapiente dolor voluptatum debitis qui, aspernatur est numquam sed culpa iure hic magnam eos maiores. Laudantium, molestiae minus quia inventore optio, unde voluptatibus commodi reprehenderit architecto, perferendis atque. Veritatis assumenda explicabo sequi animi dicta magnam adipisci error quasi temporibus doloribus, quam in, ea aut voluptatibus ab enim. Nostrum ab molestias corporis fugiat assumenda, explicabo odio velit vero dicta ullam excepturi optio exercitationem aperiam minima qui unde laboriosam accusantium nesciunt eos beatae quibusdam vel natus. Nam rem quibusdam maiores aspernatur enim dolore quisquam tenetur delectus, ipsa laborum ab voluptas vitae, excepturi in, optio at! Quam placeat fuga nobis commodi ullam voluptatem, suscipit, magnam officiis atque incidunt temporibus corporis iusto sit possimus eum nam voluptas sapiente ipsa aperiam accusamus laudantium, provident quibusdam alias. Vitae delectus voluptatum amet deserunt consectetur minus, officiis molestiae vel?
+            </p>
+            </div>
+
+</body>
+</html>
